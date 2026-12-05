@@ -23,3 +23,6 @@ Because Settle Up is a completely self-contained application, there is no instal
 * HTML5 / CSS3 / Vanilla JavaScript
 * [html2canvas](https://html2canvas.hertzen.com/) (loaded via CDN for image export)
 * [jsPDF](https://parall.ax/products/jspdf) (loaded via CDN for PDF export)
+  
+## License
+Free for personal and non-commercial use. Modifications and commercial use require prior written permission. See the [LICENSE](./LICENSE) file for full terms.
